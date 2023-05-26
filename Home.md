@@ -1,15 +1,15 @@
 
 ![](https://github.com/pinkychow1010/pinkychow1010.github.io/blob/master/assets/images/wb_logo.jpg)
 
-1. [What Is Climate Hazard Toolbox?](#what-is-climate-hazard-toolbox?)
+1. [What Is Climate Hazard Toolbox?](#what-is-climate-hazard-toolbox)
 
-2. [What Is the Toolbox For?](#what-is-the-toolbox-for?)
+2. [What Is the Toolbox For?](#what-is-the-toolbox-for)
 
-3. [What Problem Does It Solve?](#what-problem-does-it-solve?)
+3. [What Problem Does It Solve?](#what-problem-does-it-solve)
 
-4. [What Can I Do With The Toolbox?](#what-can-i-do-with-the-toolbox?)
+4. [What Can I Do With The Toolbox?](#what-can-i-do-with-the-toolbox)
 
-5. [How Does The Toolbox Accomplish Its Goals?](#how-does-the-toolbox-accomplish-its-goals?)
+5. [How Does The Toolbox Accomplish Its Goals?](#how-does-the-toolbox-accomplish-its-goals)
 
 <br>
 
